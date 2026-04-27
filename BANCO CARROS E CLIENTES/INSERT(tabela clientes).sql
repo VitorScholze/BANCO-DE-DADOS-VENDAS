@@ -1,0 +1,15 @@
+INSERT INTO clientes(nome, telefone)
+VALUES('VITOR SCHOLZE', '47997271137');
+
+INSERT INTO clientes(nome, telefone)
+VALUES('HELOISA GOMES', '47997563456');
+
+INSERT INTO clientes(nome, telefone)
+VALUES('BRUNO SCHOLZE', '47997665449');
+
+INSERT INTO clientes(nome, telefone)
+VALUES('JACKSON ADRIANO SCHOLZE', '47994567345');
+
+INSERT INTO clientes(nome, telefone)
+VALUES('CARMEN LUCIA', '47999943456')
+
